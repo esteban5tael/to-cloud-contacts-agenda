@@ -3,6 +3,8 @@ import { ServeStaticModule } from "@nestjs/serve-static";
 import { join } from "path";
 import { ConfigModule } from "@nestjs/config";
 import { TypeOrmModule } from "@nestjs/typeorm";
+import { ContactTypesModule } from './contact-types/contact-types.module';
+import { ContactsModule } from './contacts/contacts.module';
 
 @Module({
   imports: [
@@ -23,6 +25,8 @@ import { TypeOrmModule } from "@nestjs/typeorm";
       synchronize: true,
       logging: true,
     }),
+    ContactTypesModule,
+    ContactsModule,
   ],
 })
 export class AppModule {}

@@ -1,0 +1,20 @@
+comentar codigo
+
+Necesito que tomes este archivo y realices lo siguiente:  
+
+1. Refactoriza todos los comentarios existentes, corrigiendo redacción y haciéndolos más claros.  
+2. Agrega un docstring completo a la clase (explicando su propósito, atributos, métodos y casos de uso).  
+3. Documenta cada línea del código con un comentario que describa claramente qué hace.  
+4. El estilo de los comentarios debe ser profesional, conciso y fácil de entender. 
+5. Obligatorio que sea en español.
+
+
+generar el texto de los commits
+
+Quiero que leas este historial de cambios (diff) y generes un mensaje de commit siguiendo estas reglas:
+
+1. Usa el estilo de Conventional Commits (feat:, fix:, refactor:, docs:, test:, chore:, etc).
+2. La primera línea debe ser corta (máx. 72 caracteres), clara y en imperativo, resumiendo el cambio principal.
+3. Si es necesario, agrega una descripción extendida en párrafos debajo, explicando por qué se hizo el cambio y qué impacto tiene.
+4. No repitas los nombres de archivos, enfócate en el propósito del cambio.
+5. Obligatorio que sea en español.

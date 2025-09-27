@@ -1,0 +1,7 @@
+# Build output
+dist/
+build/
+# Node.js
+node_modules/
+# PostgreSQL data directory
+postgres/

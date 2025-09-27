@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda de Contactos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+
+    h1 {
+      color: #4da6ff;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      color: #9db2ce;
+      margin: 0.5rem 0 2rem 0;
+      font-weight: 400;
+    }
+
+    .card {
+      background-color: #1e1e1e;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      text-align: center;
+      max-width: 500px;
+    }
+
+    .tech {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 1.5rem;
+    }
+
+    .tech div {
+      background-color: #2a2a2a;
+      padding: 1rem;
+      border-radius: 8px;
+      flex: 1;
+      margin: 0 0.5rem;
+      transition: background 0.3s ease;
+    }
+
+    .tech div:hover {
+      background-color: #3a3a3a;
+    }
+
+    .tech span {
+      display: block;
+      color: #4da6ff;
+      font-weight: bold;
+      margin-bottom: 0.3rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📒 Agenda de Contactos</h1>
+    <h2>Un ejemplo simple pero útil con NestJS y PostgreSQL</h2>
+
+    <p>
+      Esta aplicación muestra cómo construir un backend sólido con 
+      <strong>NestJS</strong> y persistir la información en una base de datos 
+      <strong>PostgreSQL</strong>.
+    </p>
+
+    <div class="tech">
+      <div>
+        <span>⚙️ Backend</span>
+        NestJS
+      </div>
+      <div>
+        <span>🗄️ Base de Datos</span>
+        PostgreSQL
+      </div>
+    </div>
+
+    <footer>
+      Desarrollado para demostrar la utilidad de NestJS + Postgres en proyectos reales.
+    </footer>
+  </div>
+</body>
+</html>
